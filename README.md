@@ -113,6 +113,23 @@ A console quiz that generates arithmetic questions, checks answers, tracks right
 
 ➡️ [View Math Quiz Game](https://github.com/abogazee515-droid/Math-Quiz-Game)
 
+
+### C++ Console Applications — Bank Management
+
+#### 🏦 Bank Management System
+A console-based C++ application for managing client records. It supports listing, adding, deleting, updating, and searching for clients, with text-file storage for persistence.
+
+➡️ [View Bank Management System](https://github.com/abogazee515-droid/Bank-Management-System)
+
+Documentation includes the [program flow](https://github.com/abogazee515-droid/Bank-Management-System/blob/main/docs/PROGRAM_FLOW.md) and [data-file persistence](https://github.com/abogazee515-droid/Bank-Management-System/blob/main/docs/DATA_FILE_AND_PERSISTENCE.md).
+
+#### 💳 Bank Management System Extension
+An extended C++ console application that adds deposit, withdrawal, and total-balance operations to client management. It uses vectors for in-memory processing and a text file to persist client records.
+
+➡️ [View Bank Management System Extension](https://github.com/abogazee515-droid/Bank-Management-System-Extension-)
+
+Explore its [program flow](https://github.com/abogazee515-droid/Bank-Management-System-Extension-/blob/main/docs/PROGRAM_FLOW.md), [function reference](https://github.com/abogazee515-droid/Bank-Management-System-Extension-/blob/main/docs/FUNCTION_REFERENCE.md), and [transaction and persistence notes](https://github.com/abogazee515-droid/Bank-Management-System-Extension-/blob/main/docs/TRANSACTIONS_AND_PERSISTENCE.md).
+
 ---
 
 ## 🎯 Current Goals
