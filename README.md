@@ -82,6 +82,23 @@ I am progressing through the ProgrammingAdvices roadmap step by step, combining 
 
 ---
 
+## ⭐ Selected Projects
+
+These repositories are selected to highlight practical C++ development, problem solving, data structures, and object-oriented programming.
+
+| Project | What it demonstrates |
+|---|---|
+| [Bank Management System Extension](https://github.com/abogazee515-droid/Bank-Management-System-Extension-) | Client management, deposits and withdrawals, vectors, and file persistence |
+| [Bank Management System](https://github.com/abogazee515-droid/Bank-Management-System) | CRUD operations and text-file-based client records |
+| [Math Quiz Game](https://github.com/abogazee515-droid/Math-Quiz-Game) | Random question generation, enums, structures, answer checking, and score tracking |
+| [Rock-Paper-Scissors Game](https://github.com/abogazee515-droid/Rock-Paper-Scissors-Game) | Game logic, random choices, input validation, and round/score management |
+| [Binary Search Tree](https://github.com/abogazee515-droid/-BinarySearchTree_0206) | Tree-based data organization and searching |
+| [Singly Linked List](https://github.com/abogazee515-droid/0206_singlelinkedlist) | Dynamic node-based data structure implementation |
+| [Stack Using Linked List](https://github.com/abogazee515-droid/stackUsingLinkedList_0206) | Stack operations implemented with linked-list nodes |
+| [OOP Relationships and Inheritance](https://github.com/abogazee515-droid/-RelasidanInheritance_0206) | C++ examples of inheritance, association, aggregation, and composition |
+
+---
+
 ## 📂 Projects
 
 My repositories document my progression from programming fundamentals and problem solving to algorithms and complete C++ console projects.
